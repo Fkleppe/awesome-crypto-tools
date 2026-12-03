@@ -30,6 +30,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [CryptoCompare](https://cryptocompare.com) — Real-time and historical crypto data with exchange reviews.
 - [LiveCoinWatch](https://livecoinwatch.com) — Real-time price tracking with portfolio features.
 - [Nomics](https://nomics.com) — Clean, institutional-grade market data API.
+-  [BT4 Global](https://rhansui.github.io/bt4.html) — Free, privacy-first Android market tracker combining 24/7 live crypto charts, large trade flow monitoring ($35K+ on Binance), RSI (14), US macro, ECB FX, and commodities with zero personal data collected.
 
 ## Derivatives & Perpetual Futures
 
