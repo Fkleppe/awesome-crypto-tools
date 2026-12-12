@@ -39,6 +39,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [Laevitas](https://laevitas.ch) — Derivatives analytics covering perps, options, and volatility surfaces.
 - [DefiLlama Derivatives](https://defillama.com/derivatives) — DEX derivatives volume and TVL tracking.
 - [Velo Data](https://velo.xyz) — Institutional-grade crypto derivatives data.
+- [HypeBasis](https://hypebasis.io/funding) — Hyperliquid perpetual funding rates and open interest by market.
 
 ## Exchange Reviews & Comparisons
 
