@@ -50,6 +50,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 
 ## Bonuses & Promotions
 
+- [Invite Field Guide](https://invite-field-guide.vercel.app/) — Check KuCoin and Bitunix invite URLs locally and compare trading fees with a cash reward. Maintained by this list’s owner. The separate exchange guides contain affiliate advertising.
 - [InsideCryptoReview Bonuses](https://insidecryptoreview.com/bonuses) — Verified crypto exchange and wallet bonus codes, updated regularly.
 - [2Bitcoins Deals](https://2bitcoins.com/deals) — Curated exchange signup deals and fee discounts.
 - [PerpFinder Deals](https://perpfinder.com/deals) — Fee discounts and signup bonuses for perpetual futures platforms.
