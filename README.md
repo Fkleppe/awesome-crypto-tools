@@ -104,6 +104,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [Binance Research](https://research.binance.com) — Market analysis and industry reports.
 - [CoinDesk](https://coindesk.com) — Legacy crypto news publication.
 - [The Defiant](https://thedefiant.io) — DeFi-focused news and interviews.
+- [Mooncatcher Wire](https://www.mooncatcherwire.com) — Live crypto news ranked by market impact.
 
 ## Developer Tools
 
