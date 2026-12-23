@@ -64,6 +64,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [Santiment](https://santiment.net) — On-chain, social, and development activity metrics.
 - [Parsec](https://parsec.fi) — Real-time DeFi analytics and position monitoring.
 - [DeBank](https://debank.com) — Multi-chain DeFi portfolio and whale tracking.
+- [UMIQO Explorer](https://umiqo.technology/explorer/) — Public blocks, transaction receipts and address history on the UMIQO blockchain.
 
 ## Portfolio Trackers
 
