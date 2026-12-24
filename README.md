@@ -63,6 +63,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [Arkham Intelligence](https://arkhamintelligence.com) — Entity-level blockchain analytics and wallet tracking.
 - [Santiment](https://santiment.net) — On-chain, social, and development activity metrics.
 - [Parsec](https://parsec.fi) — Real-time DeFi analytics and position monitoring.
+- [PactVerity Pool Ruler](https://pactverity.com/tools/pool-ruler#comparison) — Compare fee-inclusive constant-product estimates with four recorded Raydium quotes on Solana.
 - [DeBank](https://debank.com) — Multi-chain DeFi portfolio and whale tracking.
 
 ## Portfolio Trackers
