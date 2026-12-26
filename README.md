@@ -30,6 +30,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [CryptoCompare](https://cryptocompare.com) — Real-time and historical crypto data with exchange reviews.
 - [LiveCoinWatch](https://livecoinwatch.com) — Real-time price tracking with portfolio features.
 - [Nomics](https://nomics.com) — Clean, institutional-grade market data API.
+- [CryptoState](https://cryptostate.wiki/en/coins) — Compare cryptocurrency prices, market caps and 24-hour volume, and filter coins by volatility.
 
 ## Derivatives & Perpetual Futures
 
