@@ -39,6 +39,7 @@ Whether you're a day trader, long-term investor, or DeFi researcher, this list c
 - [Laevitas](https://laevitas.ch) — Derivatives analytics covering perps, options, and volatility surfaces.
 - [DefiLlama Derivatives](https://defillama.com/derivatives) — DEX derivatives volume and TVL tracking.
 - [Velo Data](https://velo.xyz) — Institutional-grade crypto derivatives data.
+- [Whitelist Media Funding Rates](https://whitelist1.media/en/tools/funding-rates) — Compares hourly funding rates for the same perpetual contract on two exchanges and charts the spread for up to 30 days.
 
 ## Exchange Reviews & Comparisons
 
